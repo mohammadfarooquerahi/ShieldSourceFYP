@@ -1,4 +1,4 @@
-# Shield-Source 🛡️
+# Shield-Source 
 ## About The System
 ShieldSource is an integrated cyber incident response system leveraging artificial intelligence for real-time threat detection and automated alert generation.
 ### Cybersecurity Incident Response System
@@ -10,7 +10,7 @@ Shield-Source is structured around industry-standard incident handling phases:
 * *Detection & Analysis:* Automated log ingestion and continuous threat scoring to identify anomalies.
 * *Containment & Eradication:* Rapid alert triage, severity mapping, and recommended remediation workflows.
 * *Post-Incident Activity:* Comprehensive audit logging and exportable incident timelines for forensic review.
-## 📌 Project Overview
+##  Project Overview
 
 Shield-Source is a full-stack cybersecurity incident response platform that enables:
 
@@ -48,7 +48,7 @@ The platform enforces strict Role-Based Access Control (RBAC) across all dashboa
 
 ---
 
-## 👥 Team Information
+##  Team Information
 
 | Role              | Responsibility                          |
 |-------------------|-----------------------------------------|
@@ -59,7 +59,7 @@ The platform enforces strict Role-Based Access Control (RBAC) across all dashboa
 
 ---
 
-## ✅ Prerequisites
+##  Prerequisites
 
 Make sure all of the following are installed before setting up the project:
 
@@ -76,7 +76,7 @@ When deploying in an isolated testing environment, configure the following core 
 * INGESTION_POLLING_RATE: Sets the frequency (in seconds) for scanning incoming log pipelines.
 * SEVERITY_THRESHOLD: The minimum threat score required to trigger an automated dashboard alert.
 * ENABLE_AUDIT_TRAIL: Enforces immutable logging of all analyst actions within the triage interface.
-## 🗂️ Project Structure
+##  Project Structure
 
 ```
 shield-source/
@@ -108,7 +108,7 @@ shield-source/
 
 ---
 
-## ⚙️ Setup Instructions
+##  Setup Instructions
 
 ### Step 1 — Clone the Repository
 
@@ -142,7 +142,7 @@ Expected tables: `users`, `incidents`, `files`, `expert_notes`, `incident_notes`
 | admin@shieldsource.local      | admin123   | admin  |
 | expert@shieldsource.local     | expert123  | expert |
 
-> ⚠️ **Change these passwords immediately after first login!**
+>  **Change these passwords immediately after first login!**
 
 ---
 
@@ -375,7 +375,7 @@ curl -X POST http://localhost:8000/analyze \
 
 ---
 
-## 📊 ML Model Details
+##  ML Model Details
 
 | Parameter        | Value                               |
 |------------------|-------------------------------------|
@@ -401,7 +401,7 @@ curl -X POST http://localhost:8000/analyze \
 
 ---
 
-## 🚀 Running All Services (Quick Start)
+##  Running All Services (Quick Start)
 
 Open three terminal windows:
 
@@ -432,7 +432,7 @@ Open your browser at: **http://localhost:3000**
 2. Install dependencies using pip install -r requirements.txt.
 3. Run the application locally to access the ShieldSource dashboard.
 
-## 📝 License
+##  License
 
 This project is developed for academic purposes as part of a Final Year Project.
 
