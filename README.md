@@ -5,7 +5,11 @@ ShieldSource is an integrated cyber incident response system leveraging artifici
 **Final Year Project (FYP) — Bachelor of Computer Science**
 
 ---
-
+## Incident Response Lifecycle (NIST SP 800-61 Alignment)
+Shield-Source is structured around industry-standard incident handling phases:
+* *Detection & Analysis:* Automated log ingestion and continuous threat scoring to identify anomalies.
+* *Containment & Eradication:* Rapid alert triage, severity mapping, and recommended remediation workflows.
+* *Post-Incident Activity:* Comprehensive audit logging and exportable incident timelines for forensic review.
 ## 📌 Project Overview
 
 Shield-Source is a full-stack cybersecurity incident response platform that enables:
