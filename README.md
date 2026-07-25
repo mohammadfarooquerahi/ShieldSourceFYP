@@ -71,7 +71,11 @@ Make sure all of the following are installed before setting up the project:
 | Git          | Latest   | https://git-scm.com                           |
 
 ---
-
+## Configuration Parameters
+When deploying in an isolated testing environment, configure the following core parameters:
+* INGESTION_POLLING_RATE: Sets the frequency (in seconds) for scanning incoming log pipelines.
+* SEVERITY_THRESHOLD: The minimum threat score required to trigger an automated dashboard alert.
+* ENABLE_AUDIT_TRAIL: Enforces immutable logging of all analyst actions within the triage interface.
 ## 🗂️ Project Structure
 
 ```
