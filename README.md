@@ -18,7 +18,13 @@ Shield-Source is a full-stack cybersecurity incident response platform that enab
 - **Cybersecurity Experts** to review assigned incidents, analyse evidence, and write forensic notes.
 - **Admins** to manage users, assign experts, and monitor the overall incident dashboard.
 - **ML Microservice** to automatically classify uploaded log files into attack categories (SQL Injection, Brute Force, DDoS, Path Traversal, Normal) with a confidence score and severity rating.
-
+## User Roles & Permissions
+The platform enforces strict Role-Based Access Control (RBAC) across all dashboard modules:
+| Role | Permissions |
+| :--- | :--- |
+| *SOC Analyst* | View incoming alerts, acknowledge triage alerts, and append analysis notes. |
+| *Incident Responder* | Escalate alert severity, assign mitigation tasks, and modify incident status. |
+| *System Admin* | Manage user accounts, configure threat scoring thresholds, and audit system logs. |
 ### System Architecture
 
 ```
