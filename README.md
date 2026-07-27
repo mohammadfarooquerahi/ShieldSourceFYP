@@ -269,7 +269,7 @@ npm run dev       # Development server on http://localhost:3000
 
 ---
 
-## 🌐 API Endpoints
+##  API Endpoints
 
 ### Node.js Backend (Port 5000)
 
@@ -364,7 +364,7 @@ curl -X POST http://localhost:8000/analyze \
 
 ---
 
-## 🔒 Security Notes
+##  Security Notes
 
 1. **Never commit `.env` files** — add them to `.gitignore`
 2. **Passwords** are stored as bcrypt hashes (cost factor 10) — never plain text
